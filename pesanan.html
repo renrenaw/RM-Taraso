@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pesanan - Taraso Minang</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="promo-bar">
+      Gratis ongkir untuk pembelian pertama · Minimal Rp100.000
+    </div>
+
+    <nav class="navbar" aria-label="Navigasi utama">
+      <div class="nav-inner">
+        <a class="nav-brand" href="index.html" aria-label="Kembali ke beranda">
+          <span class="brand-mark">R</span>
+          <span class="brand-name">raso <strong>minang</strong></span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="navLinks"
+          aria-label="Buka navigasi"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html#Menu">Menu</a>
+          <a href="index.html#CeritaKami">Cerita Kami</a>
+          <a href="index.html#Ulasan">Ulasan</a>
+          <a class="cart-link" href="pesanan.html">
+            Pesan sekarang <span id="jumlahKeranjang">0</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section id="Keranjang">
+        <p class="section-kicker">Hampir siap dinikmati</p>
+        <h2>Pesanan Anda</h2>
+        <p id="keranjangKosong" class="empty-cart">
+          Keranjang masih kosong.
+          <a href="index.html#Menu">Pilih menu terlebih dahulu</a>
+        </p>
+        <div id="daftarKeranjang"></div>
+        <button id="kosongkanKeranjang" class="tombol-kosongkan" type="button">
+          Hapus semua pesanan
+        </button>
+        <p class="total-keranjang">
+          Total: <strong id="totalKeranjang">Rp0</strong>
+        </p>
+        <form id="formPesanan" novalidate>
+          <h3>Data pemesan</h3>
+          <label for="namaPemesan">Nama lengkap</label>
+          <input
+            id="namaPemesan"
+            name="nama"
+            type="text"
+            minlength="2"
+            maxlength="100"
+            required
+            autocomplete="name"
+          />
+          <label for="teleponPemesan">Nomor telepon</label>
+          <input
+            id="teleponPemesan"
+            name="telepon"
+            type="tel"
+            required
+            inputmode="tel"
+            autocomplete="tel"
+            placeholder="Contoh: 081234567890"
+          />
+          <label for="metodePengantaran">Cara menerima pesanan</label>
+          <select id="metodePengantaran" name="metode" required>
+            <option value="antar">Diantar ke alamat</option>
+            <option value="ambil">Ambil sendiri di rumah makan</option>
+          </select>
+          <div id="alamatPengirimanGroup">
+            <label for="alamatPengiriman">Alamat pengantaran</label>
+            <textarea
+              id="alamatPengiriman"
+              name="alamat"
+              rows="3"
+              minlength="10"
+              maxlength="250"
+              required
+              autocomplete="street-address"
+              placeholder="Jalan, nomor rumah, kelurahan, kecamatan"
+            ></textarea>
+          </div>
+          <label for="catatanPesanan"
+            >Catatan pesanan <span>(opsional)</span></label
+          >
+          <textarea
+            id="catatanPesanan"
+            name="catatan"
+            rows="3"
+            maxlength="300"
+            placeholder="Contoh: tidak pedas, sambal dipisah"
+          ></textarea>
+          <p id="pesanValidasi" class="pesan-form" aria-live="polite"></p>
+          <button type="submit">Buat pesanan</button>
+        </form>
+        <section id="struk" class="receipt" aria-live="polite" hidden>
+          <div class="receipt-paper">
+            <header class="receipt-heading">
+              <p class="receipt-brand">Taraso Minang</p>
+              <h2>Struk Pemesanan</h2>
+              <p id="nomorStruk"></p>
+              <p id="waktuStruk"></p>
+            </header>
+            <hr />
+            <h3>Detail pesanan</h3>
+            <div id="rincianItemStruk"></div>
+            <p class="receipt-total">Total <strong id="totalStruk"></strong></p>
+            <h3>Data pemesan</h3>
+            <div id="dataPemesanStruk"></div>
+            <p id="catatanStruk" class="receipt-note" hidden></p>
+            <p class="receipt-thanks">
+              Terima kasih telah memesan di Taraso Minang.
+            </p>
+          </div>
+          <div class="receipt-actions">
+            <button id="simpanStrukPng" type="button">
+              Simpan sebagai PNG
+            </button>
+            <button id="cetakStruk" class="button-secondary" type="button">
+              Cetak / Simpan sebagai PDF
+            </button>
+            <p>
+              Untuk PDF, pilih <strong>Save as PDF</strong> pada dialog cetak.
+            </p>
+            <p id="statusStruk" aria-live="polite"></p>
+          </div>
+        </section>
+        <p class="back-to-menu">
+          <a href="index.html#Menu">← Kembali memilih menu</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p><strong>Taraso Minang</strong></p>
+      <p>Dimasak dengan hati, dari Sumatera Barat.</p>
+      <nav aria-label="Navigasi footer">
+        <a href="index.html#Menu">Menu</a>
+        <a href="index.html#CeritaKami">Cerita Kami</a>
+        <a href="index.html#Ulasan">Ulasan</a>
+      </nav>
+    </footer>
+  </body>
+</html>

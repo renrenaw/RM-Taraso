@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taraso Minang - Sajian Asli Ranah Minang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="promo-bar">
+      Gratis ongkir untuk pembelian pertama · Minimal Rp100.000
+    </div>
+
+    <nav class="navbar" aria-label="Navigasi utama">
+      <div class="nav-inner">
+        <a class="nav-brand" href="#" aria-label="Kembali ke atas">
+          <span class="brand-mark">R</span>
+          <span class="brand-name">raso <strong>minang</strong></span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="navLinks"
+          aria-label="Buka navigasi"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="#Menu">Menu</a>
+          <a href="#CeritaKami">Cerita Kami</a>
+          <a href="#Ulasan">Ulasan</a>
+          <a href="#Kontak">Kontak</a>
+          <a class="cart-link" href="pesanan.html">
+            Pesan sekarang <span id="jumlahKeranjang">0</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Dari Ranah Minang, dengan cinta</p>
+          <h1>Rasa asli yang <span>bikin rindu.</span></h1>
+          <p class="hero-subtitle">
+            Hangatnya masakan rumah, kaya rempah Sumatera Barat. Kami hadirkan
+            cita rasa Minang autentik langsung ke meja makananmu.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#Menu"
+              >Jelajahi menu <b>→</b></a
+            >
+            <a class="button button-secondary" href="#CeritaKami"
+              >Cerita kami <b>→</b></a
+            >
+          </div>
+          <div class="hero-rating" aria-label="Rating lima bintang">
+            <div>★★★★★</div>
+            <p>Disukai pecinta kuliner Nusantara</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- --- Bagian 1: Cerita Kami --- -->
+      <section id="CeritaKami">
+        <div class="story-copy">
+          <p class="section-kicker">Tentang Kami</p>
+          <h2>Lebih dari sekadar makanan</h2>
+          <p>
+            <strong>RM Taraso Minang</strong> adalah rumah makan Padang yang
+            berdiri sejak tahun 2015. Bagi kami, masakan Minang adalah cerita
+            tentang keluarga, kebersamaan, dan kampung halaman.
+          </p>
+          <p>
+            Seluruh masakan kami <strong>dimasak segar setiap hari</strong>
+            dan disajikan dengan cara hidang, sehingga Anda dapat memilih lauk
+            favorit di meja.
+          </p>
+        </div>
+        <div class="story-image">
+          <img src="assets/hidang.jpg" alt="Hidangan Minang di atas meja" />
+        </div>
+      </section>
+
+      <!-- --- Bagian 1: Menu Kami --- -->
+      <section id="Menu">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Pilihan Favorit</p>
+            <h2>Menu Kami</h2>
+          </div>
+        </div>
+        <div class="menu-tools">
+          <label for="cariMenu">Cari menu</label>
+          <input
+            id="cariMenu"
+            type="search"
+            placeholder="Contoh: rendang"
+            autocomplete="off"
+          />
+          <p id="hasilPencarian" aria-live="polite"></p>
+        </div>
+        <article>
+          <img src="assets/Rendang.jpg" alt="Rendang daging" loading="lazy" />
+          <p>Lauk Utama</p>
+          <h3>Rendang Daging</h3>
+          <p>Rp38.000</p>
+          <p>Daging empuk dimasak lama dalam racikan rempah khas Minang.</p>
+          <div class="menu-order-controls">
+            <span class="menu-control-label">Tambah ke keranjang</span>
+            <button
+              type="button"
+              data-action="decrease"
+              aria-label="Kurangi Rendang Daging"
+              disabled
+            >
+              -
+            </button>
+            <span class="menu-quantity" aria-live="polite">0</span>
+            <button
+              type="button"
+              data-action="increase"
+              aria-label="Tambah Rendang Daging"
+            >
+              +
+            </button>
+          </div>
+        </article>
+
+        <article>
+          <img src="assets/Ayam pop.jpg" alt="Ayam Pop" loading="lazy" />
+          <p>Lauk Utama</p>
+          <h3>Ayam Pop</h3>
+          <p>Rp22.000</p>
+          <p>
+            Ayam lembut dengan cita rasa gurih khas Minang, dimasak dengan bumbu
+            rempah pilihan hingga meresap sempurna
+          </p>
+          <div class="menu-order-controls">
+            <span class="menu-control-label">Tambah ke keranjang</span>
+            <button
+              type="button"
+              data-action="decrease"
+              aria-label="Kurangi Ayam Pop"
+              disabled
+            >
+              -
+            </button>
+            <span class="menu-quantity" aria-live="polite">0</span>
+            <button
+              type="button"
+              data-action="increase"
+              aria-label="Tambah Ayam Pop"
+            >
+              +
+            </button>
+          </div>
+        </article>
+
+        <article>
+          <img src="assets/Gulai ayam.jpg" alt="Gulai Ayam" loading="lazy" />
+          <p>Lauk Utama</p>
+          <h3>Gulai Ayam</h3>
+          <p>Rp21.000</p>
+          <p>
+            Potongan ayam empuk dimasak dalam kuah santan kental dengan
+            perpaduan rempah khas Minang yang kaya rasa.
+          </p>
+          <div class="menu-order-controls">
+            <span class="menu-control-label">Tambah ke keranjang</span>
+            <button
+              type="button"
+              data-action="decrease"
+              aria-label="Kurangi Gulai Ayam"
+              disabled
+            >
+              -
+            </button>
+            <span class="menu-quantity" aria-live="polite">0</span>
+            <button
+              type="button"
+              data-action="increase"
+              aria-label="Tambah Gulai Ayam"
+            >
+              +
+            </button>
+          </div>
+        </article>
+
+        <article>
+          <img src="assets/Dendeng.jpg" alt="Dendeng Balado" loading="lazy" />
+          <p>Lauk Utama</p>
+          <h3>Dendeng Balado</h3>
+          <p>Rp27.000</p>
+          <p>
+            PIrisan daging sapi tipis yang digoreng hingga renyah, disajikan
+            dengan sambal balado pedas yang menggugah selera.
+          </p>
+          <div class="menu-order-controls">
+            <span class="menu-control-label">Tambah ke keranjang</span>
+            <button
+              type="button"
+              data-action="decrease"
+              aria-label="Kurangi Dendeng Balado"
+              disabled
+            >
+              -
+            </button>
+            <span class="menu-quantity" aria-live="polite">0</span>
+            <button
+              type="button"
+              data-action="increase"
+              aria-label="Tambah Dendeng Balado"
+            >
+              +
+            </button>
+          </div>
+        </article>
+
+        <article>
+          <img src="assets/Telur.jpg" alt="Telur Balado" loading="lazy" />
+          <p>Lauk Pendamping</p>
+          <h3>Telur Balado</h3>
+          <p>Rp25.000</p>
+          <p>
+            Telur rebus yang digoreng ringan dan dilumuri sambal balado dengan
+            perpaduan rasa pedas dan gurih.
+          </p>
+          <div class="menu-order-controls">
+            <span class="menu-control-label">Tambah ke keranjang</span>
+            <button
+              type="button"
+              data-action="decrease"
+              aria-label="Kurangi Telur Balado"
+              disabled
+            >
+              -
+            </button>
+            <span class="menu-quantity" aria-live="polite">0</span>
+            <button
+              type="button"
+              data-action="increase"
+              aria-label="Tambah Telur Balado"
+            >
+              +
+            </button>
+          </div>
+        </article>
+
+        <article>
+          <img src="assets/Sate.jpg" alt="Sate Padang" loading="lazy" />
+          <p>Lauk Pendamping</p>
+          <h3>Sate Padang</h3>
+          <p>Rp30.000</p>
+          <p>
+            Sate daging yang disajikan dengan bumbu kacang dan sambal balado.
+          </p>
+          <div class="menu-order-controls">
+            <span class="menu-control-label">Tambah ke keranjang</span>
+            <button
+              type="button"
+              data-action="decrease"
+              aria-label="Kurangi Sate Padang"
+              disabled
+            >
+              -
+            </button>
+            <span class="menu-quantity" aria-live="polite">0</span>
+            <button
+              type="button"
+              data-action="increase"
+              aria-label="Tambah Sate Padang"
+            >
+              +
+            </button>
+          </div>
+        </article>
+
+        <article>
+          <img src="assets/Jangek.jpg" alt="Jangek Siram" loading="lazy" />
+          <p>Lauk Pendamping</p>
+          <h3>Jangek Siram</h3>
+          <p>Rp15.000</p>
+          <p>
+            Kerupuk kulit sapi yang renyah disiram kuah gulai khas Minang dengan
+            cita rasa gurih dan kaya rempah.
+          </p>
+          <div class="menu-order-controls">
+            <span class="menu-control-label">Tambah ke keranjang</span>
+            <button
+              type="button"
+              data-action="decrease"
+              aria-label="Kurangi Jangek Siram"
+              disabled
+            >
+              -
+            </button>
+            <span class="menu-quantity" aria-live="polite">0</span>
+            <button
+              type="button"
+              data-action="increase"
+              aria-label="Tambah Jangek Siram"
+            >
+              +
+            </button>
+          </div>
+        </article>
+
+        <article>
+          <img
+            src="assets/Gulai singkong.jpg"
+            alt="Gulai Singkong"
+            loading="lazy"
+          />
+          <p>Lauk Pendamping</p>
+          <h3>Gulai Singkong</h3>
+          <p>Rp15.000</p>
+          <p>
+            Daun singkong segar yang direbus hingga empuk, cocok menjadi
+            pelengkap hidangan khas Minang.
+          </p>
+          <div class="menu-order-controls">
+            <span class="menu-control-label">Tambah ke keranjang</span>
+            <button
+              type="button"
+              data-action="decrease"
+              aria-label="Kurangi Gulai Singkong"
+              disabled
+            >
+              -
+            </button>
+            <span class="menu-quantity" aria-live="polite">0</span>
+            <button
+              type="button"
+              data-action="increase"
+              aria-label="Tambah Gulai Singkong"
+            >
+              +
+            </button>
+          </div>
+        </article>
+
+        <article>
+          <img src="assets/Nasi.jpg" alt="Nasi" loading="lazy" />
+          <p>Lauk Pendamping</p>
+          <h3>Nasi</h3>
+          <p>Rp10.000</p>
+          <p>
+            Nasi putih hangat dengan tekstur pulen yang cocok dipadukan dengan
+            berbagai lauk khas Minang.
+          </p>
+          <div class="menu-order-controls">
+            <span class="menu-control-label">Tambah ke keranjang</span>
+            <button
+              type="button"
+              data-action="decrease"
+              aria-label="Kurangi Nasi"
+              disabled
+            >
+              -
+            </button>
+            <span class="menu-quantity" aria-live="polite">0</span>
+            <button
+              type="button"
+              data-action="increase"
+              aria-label="Tambah Nasi"
+            >
+              +
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- --- Bagian 3: Jenis Masakan --- -->
+      <section id="SeputarMasakan">
+        <h2>Jenis Masakan Khas Sumatera Barat</h2>
+        <!-- Unordered list: daftar tanpa urutan -->
+        <h3>Kelompok Masakan</h3>
+        <ul>
+          <li>
+            <strong>Gulai</strong> - masakan berkuah santan dengan bumbu kuning
+          </li>
+          <li><strong>Balado</strong> - masakan dengan sambal cabai merah</li>
+          <li>
+            <strong>Goreng dan Bakar</strong> - lauk digoreng atau dibakar
+            dengan bumbu
+          </li>
+          <li>
+            <strong>Sayur</strong> - daun singkong, nangka muda, dan sayur
+            lainnya
+          </li>
+        </ul>
+      </section>
+
+      <!-- --- Bagian 4: Ulasan --- -->
+      <section id="Ulasan">
+        <p>Kata mereka</p>
+        <h2>Hangatnya sampai ke hati.</h2>
+        <p>★★★★★</p>
+        <blockquote>
+          "Rendangnya mengingatkan masakan Ibu di kampung. Bumbunya meresap
+          banget, porsinya juga pas. Bakal pesan lagi!"
+        </blockquote>
+        <p>Nadia P. — Pelanggan Raso Minang</p>
+      </section>
+
+      <!-- --- Bagian 5: Kontak --- -->
+      <section id="Kontak">
+        <h2>Hubungi Kami</h2>
+        <address>
+          Jl. Tinggal Kenangan, Tangerang Selatan, Banten<br />
+          Telepon: <a href="tel:+6281234567890">0812-3456-7890</a><br />
+          Email:
+          <a href="mailto:halo@sariminang.example">halo@sariminang.example</a>
+        </address>
+      </section>
+    </main>
+
+    <footer>
+      <p><strong>Taraso Minang</strong></p>
+      <p>Dimasak dengan hati, dari Sumatera Barat.</p>
+      <nav>
+        <a href="#Menu">Menu</a>
+        <a href="#CeritaKami">Cerita Kami</a>
+        <a href="#Ulasan">Ulasan</a>
+        <a href="#Keranjang">Keranjang</a>
+      </nav>
+    </footer>
+  </body>
+</html>
